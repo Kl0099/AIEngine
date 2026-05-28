@@ -1,0 +1,8 @@
+{
+  "name": "@repo/parser",
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^25.9.1"
+  }
+}

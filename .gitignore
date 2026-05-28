@@ -2,6 +2,7 @@
 
 # Dependencies
 node_modules
+.lancedb
 .pnp
 .pnp.js
 
